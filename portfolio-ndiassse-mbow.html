@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ndiassé Mbow — développeur web et mobile full-stack junior, Dakar, Sénégal.">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Ndiassé Mbow — Développeur web & mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { paper:'#f5f4ef', ink:'#20231f', muted:'#777b72', line:'#dcded5', accent:'#526b4d' },
+      fontFamily: { sans:['DM Sans','sans-serif'], display:['Manrope','sans-serif'], mono:['DM Mono','monospace'] }
+    }}}
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    body{background:#f5f4ef;color:#20231f}
+    ::selection{background:#dce7d5;color:#20231f}
+    .hairline{border-color:#dcded5}
+    .mono{font-family:'DM Mono',monospace}
+    .project-link{transition:background .2s ease,border-color .2s ease}
+    .project-link:hover{background:#eeeee7;border-color:#aeb6a7}
+    .nav a{transition:color .2s}
+    .nav a:hover{color:#526b4d}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:.75rem;z-index:100}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10 h-[76px] flex items-center justify-between">
+      <a href="#haut" class="font-display font-extrabold tracking-tight text-lg">NM<span class="text-accent">.</span></a>
+      <nav class="nav hidden sm:flex items-center gap-7 text-sm text-muted" aria-label="Navigation principale">
+        <a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a>
+      </nav>
+      <a href="#contact" class="text-sm font-semibold border border-ink rounded-full px-4 py-2 hover:bg-ink hover:text-paper transition">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section id="haut" class="max-w-6xl mx-auto px-6 lg:px-10 pt-20 sm:pt-28 pb-20 sm:pb-28">
+      <p class="mono text-xs tracking-[.16em] text-accent uppercase mb-8">Développeur web & mobile · Dakar, Sénégal</p>
+      <h1 class="font-display font-semibold tracking-[-.065em] leading-[.96] text-[clamp(3.5rem,10vw,8.5rem)] max-w-5xl">
+        Ndiassé<br><span class="text-accent">Mbow.</span>
+      </h1>
+      <div class="mt-12 grid md:grid-cols-[1fr_280px] gap-10 md:gap-20 items-end">
+        <p class="text-xl sm:text-2xl leading-relaxed max-w-2xl text-[#454941]">Je conçois et développe des applications web et mobiles, de la compréhension du besoin jusqu’à la mise en œuvre technique.</p>
+        <div class="text-sm leading-7 text-muted">
+          <p>Master MICDA</p><p>Informatique · Conception d’applications</p>
+          <p class="mt-3"><a class="text-ink underline underline-offset-4" href="mailto:devopsdesigngest@gmail.com">devopsdesigngest@gmail.com</a></p>
+          <p><a class="text-ink underline underline-offset-4" href="tel:+221779070965">+221 77 907 09 65</a></p>
+        </div>
+      </div>
+      <div class="mt-16 pt-5 border-t hairline flex flex-wrap gap-x-8 gap-y-3 text-xs mono text-muted uppercase tracking-wider">
+        <span>Front-end</span><span>Back-end</span><span>Applications</span><span>Modélisation de données</span>
+      </div>
+    </section>
+
+    <section id="profil" class="border-y hairline">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10 py-16 sm:py-20 grid md:grid-cols-[220px_1fr] gap-8 md:gap-20">
+        <p class="mono text-xs uppercase tracking-widest text-accent">01 / Profil</p>
+        <div class="max-w-3xl">
+          <p class="text-lg sm:text-xl leading-8">Titulaire d’un Master en MICDA (Informatique, conception d’applications), j’ai également suivi un parcours en informatique de gestion et en développement d’applications à Orange Digital Center.</p>
+          <p class="mt-5 leading-8 text-muted">Je m’intéresse à l’analyse des besoins, à la conception et à la modélisation des bases de données ainsi qu’au développement d’applications structurées, maintenables et évolutives. Mon parcours associe compétences techniques, gestion et culture numérique.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="max-w-6xl mx-auto px-6 lg:px-10 py-20 sm:py-28">
+      <div class="flex flex-wrap items-end justify-between gap-5 mb-10">
+        <div><p class="mono text-xs uppercase tracking-widest text-accent mb-4">02 / Sélection</p><h2 class="font-display text-4xl sm:text-5xl font-semibold tracking-tight">Projets réalisés</h2></div>
+        <p class="text-sm text-muted max-w-xs leading-6">Une sélection de travaux issus de mon parcours de formation et de développement.</p>
+      </div>
+
+      <article class="grid md:grid-cols-[1fr_1.15fr] gap-7 md:gap-14 py-8 border-t hairline">
+        <div>
+          <p class="mono text-xs text-muted">01 — PLATEFORME WEB</p>
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold mt-4">Plateforme d’apprentissage en ligne</h3>
+        </div>
+        <div>
+          <p class="leading-7 text-[#555a51]">Analyse des besoins et conception d’une plateforme de formation en ligne. Développement des interfaces et des fonctionnalités côté serveur, mise en place des parcours d’apprentissage, de l’authentification et de la gestion des cours. Organisation du code et suivi des versions avec Git.</p>
+          <p class="mono text-[11px] text-accent mt-5 leading-6">REACT · JAVASCRIPT · NODE.JS · EXPRESS.JS · MYSQL</p>
+        </div>
+      </article>
+      <article class="grid md:grid-cols-[1fr_1.15fr] gap-7 md:gap-14 py-8 border-t hairline">
+        <div>
+          <p class="mono text-xs text-muted">02 — APPLICATION DE GESTION</p>
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold mt-4">Aywa — Gestion de files d’attente</h3>
+        </div>
+        <div>
+          <p class="leading-7 text-[#555a51]">Conception et développement d’une application de gestion des files d’attente, avec mise en place des fonctionnalités de gestion et de suivi des passages.</p>
+          <p class="mono text-[11px] text-accent mt-5 leading-6">PHP · LARAVEL</p>
+        </div>
+      </article>
+      <article class="grid md:grid-cols-[1fr_1.15fr] gap-7 md:gap-14 py-8 border-y hairline">
+        <div>
+          <p class="mono text-xs text-muted">03 — APPLICATION WEB</p>
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold mt-4">YaAwa</h3>
+        </div>
+        <div>
+          <p class="leading-7 text-[#555a51]">Participation à la conception et au développement d’une application web associant une interface Vue.js à un back-end Laravel via Inertia.js.</p>
+          <p class="mono text-[11px] text-accent mt-5 leading-6">VUE.JS · LARAVEL · INERTIA.JS</p>
+        </div>
+      </article>
+      <div class="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
+        <p><span class="font-semibold">Hackathon Sonatel</span> <span class="text-muted">— Kaolack, 2023 · TIC et artisanat</span></p>
+        <p class="text-muted text-xs">Projets réalisés dans le cadre du parcours à ODC.</p>
+      </div>
+    </section>
+
+    <section id="competences" class="bg-[#eeeee8] border-y hairline">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10 py-20 sm:py-24">
+        <p class="mono text-xs uppercase tracking-widest text-accent mb-4">03 / Savoir-faire</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-semibold tracking-tight mb-12">Compétences</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-10">
+          <div><h3 class="font-semibold border-b border-[#cfd2c8] pb-3 mb-4">Front-end</h3><ul class="space-y-2 text-sm text-[#62675e]"><li>HTML5, CSS3</li><li>Tailwind CSS, Bootstrap</li><li>JavaScript</li><li>Vue.js, React</li></ul></div>
+          <div><h3 class="font-semibold border-b border-[#cfd2c8] pb-3 mb-4">Back-end & mobile</h3><ul class="space-y-2 text-sm text-[#62675e]"><li>PHP, Laravel</li><li>Node.js, Express.js</li><li>TypeScript</li><li>Dart, Flutter</li></ul></div>
+          <div><h3 class="font-semibold border-b border-[#cfd2c8] pb-3 mb-4">Données & outils</h3><ul class="space-y-2 text-sm text-[#62675e]"><li>SQL, MySQL</li><li>Modélisation de bases de données</li><li>Git, GitHub, GitLab</li><li>Docker, MVC, notions SOLID</li></ul></div>
+          <div><h3 class="font-semibold border-b border-[#cfd2c8] pb-3 mb-4">Transversal</h3><ul class="space-y-2 text-sm text-[#62675e]"><li>Gestion et organisation</li><li>Leadership</li><li>Travail en équipe</li><li>Intelligence émotionnelle</li><li>Culture TIC</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="parcours" class="max-w-6xl mx-auto px-6 lg:px-10 py-20 sm:py-28">
+      <div class="grid md:grid-cols-[220px_1fr] gap-8 md:gap-20">
+        <div><p class="mono text-xs uppercase tracking-widest text-accent mb-4">04 / Formation</p><h2 class="font-display text-4xl font-semibold tracking-tight">Parcours</h2></div>
+        <div>
+          <div class="grid sm:grid-cols-[130px_1fr] gap-2 py-5 border-t hairline"><p class="mono text-xs text-muted pt-1">2025 — 2026</p><div><h3 class="font-semibold">Master en MICDA</h3><p class="text-sm text-muted mt-1">Informatique, conception d’applications · UNCHK</p></div></div>
+          <div class="grid sm:grid-cols-[130px_1fr] gap-2 py-5 border-t hairline"><p class="mono text-xs text-muted pt-1">2022 — 2023</p><div><h3 class="font-semibold">Licence en Développement d’Applications</h3><p class="text-sm text-muted mt-1">UNCHK</p></div></div>
+          <div class="grid sm:grid-cols-[130px_1fr] gap-2 py-5 border-t hairline"><p class="mono text-xs text-muted pt-1">2022 — 2023</p><div><h3 class="font-semibold">DTS en Informatique de Gestion</h3><p class="text-sm text-muted mt-1">Institut Supérieur Informatique</p></div></div>
+          <div class="grid sm:grid-cols-[130px_1fr] gap-2 py-5 border-y hairline"><p class="mono text-xs text-muted pt-1">2017 — 2018</p><div><h3 class="font-semibold">Baccalauréat</h3><p class="text-sm text-muted mt-1">Lycée Mixte de Kahone</p></div></div>
+          <div class="mt-9 grid sm:grid-cols-2 gap-8">
+            <div><h3 class="text-sm font-semibold mb-2">Certifications</h3><p class="text-sm leading-6 text-muted">Commerce digital · Marketing digital<br>Programme Force-N, 2023</p></div>
+            <div><h3 class="text-sm font-semibold mb-2">Langues</h3><p class="text-sm leading-6 text-muted">Wolof : élevé<br>Français : très bon<br>Anglais : faible</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-[#20231f] text-[#f5f4ef]">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10 py-16 sm:py-20">
+        <p class="mono text-xs uppercase tracking-widest text-[#a9b99f] mb-5">05 / Contact</p>
+        <div class="grid md:grid-cols-[1fr_auto] gap-8 items-end">
+          <div><h2 class="font-display font-semibold tracking-tight text-4xl sm:text-6xl max-w-3xl">Parlons de votre prochain projet.</h2><a href="mailto:devopsdesigngest@gmail.com" class="inline-block mt-7 text-lg sm:text-xl underline underline-offset-8 decoration-[#a9b99f] hover:text-[#c9d9bd]">devopsdesigngest@gmail.com ↗</a></div>
+          <div class="flex flex-wrap md:flex-col gap-x-5 gap-y-3 text-sm text-[#c3c7bd]">
+            <a href="tel:+221779070965" class="hover:text-white">+221 77 907 09 65</a>
+            <a href="https://gitlab.com/ndiassembow221221" target="_blank" rel="noopener noreferrer" class="hover:text-white">GitLab ↗</a>
+            <a href="https://github.com/ndiassembow221221-prog" target="_blank" rel="noopener noreferrer" class="hover:text-white">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/ndiasse-mbow-2086b4397/" target="_blank" rel="noopener noreferrer" class="hover:text-white">LinkedIn ↗</a>
+            <a href="https://www.tiktok.com/@me221___" target="_blank" rel="noopener noreferrer" class="hover:text-white">TikTok ↗</a>
+            <a href="https://web.facebook.com/profile.php?id=61583964820792&locale=fr_FR" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook ↗</a>
+            <a href="https://x.com/DDesigngest" target="_blank" rel="noopener noreferrer" class="hover:text-white">X ↗</a>
+            <a href="https://www.youtube.com/channel/UC3uX4QXNDZpf0yrhQi3bkUQ" target="_blank" rel="noopener noreferrer" class="hover:text-white">YouTube ↗</a>
+            <a href="" target="_blank" rel="noopener noreferrer" class="hover:text-white">WhatsApp ↗</a>
+          </div>
+        </div>
+        <div class="border-t border-white/15 mt-14 pt-5 flex flex-wrap justify-between gap-3 text-xs text-[#92988d]"><span>© <span id="year"></span> Ndiassé Mbow</span><a href="#haut" class="hover:text-white">Retour en haut ↑</a></div>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
